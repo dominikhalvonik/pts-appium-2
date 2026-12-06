@@ -1,0 +1,4 @@
+# Copy to test.local.properties. Use the same key as the backend TEST_API_KEY.
+api.test.key=REPLACE_WITH_YOUR_TEST_KEY_AT_LEAST_32_CHARACTERS
+# Windows paths: use forward slashes, e.g. D:/TestLab/app-debug.apk
+# app.path=apps/testlab-shop-debug.apk

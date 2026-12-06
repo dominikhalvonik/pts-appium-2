@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+config/test.local.properties
+apps/*.apk
+*.log
+.DS_Store
